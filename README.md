@@ -29,6 +29,29 @@ trabajo: este `README.md` es autocontenido (no necesita abrir nada más), y
 `evidencia/` tiene los artefactos citados para quien quiera verificar un
 detalle puntual en vez de confiar en el resumen.
 
+## Correcciones tras auditoría externa (01/12/2026)
+
+Una revisión independiente (sesión externa que diseñó el plan original),
+usando únicamente GitHub, encontró 5 inconsistencias reales en una versión
+previa de este informe. Las cinco se verificaron contra los commits citados
+y se corrigieron aquí:
+
+1. El README decía "3 defectos" — el informe detallado de Fase 1 registra
+   **6** (E1, E2, E3, E5a, E5b, E6). Corregido en la sección 6.
+2. El README implicaba un defecto en OSE — los 6 confirmados caen solo en
+   **RUT y BCU**; OSE recibió propiedades nuevas, no un defecto. Corregido.
+3. El README decía "corregidos" — **no están corregidos en el código
+   fuente**: el diff entre `main` y el commit `d3c6728` no toca `rut.py` ni
+   `bcu.py`. Están detectados y protegidos con regresión, nada más.
+   Corregido en las secciones 6 y 9.
+4. El README decía "99 celdas con skill" — `LECTURA.md` dice **66** con
+   skill + 33 de ruido (99 era el total, mal etiquetado). Corregido.
+5. `hermes-skills` `main` y `exp/uyverify-f2` divergieron (21 vs 10 commits)
+   — no recomendar fusión automática. Agregado en la sección 9.
+
+También se agregó `Leanlab/Basic.lean` a `evidencia/fase3-lean-lab/`, que
+faltaba para poder reconstruir el laboratorio completo.
+
 ## 1. Inventario de componentes reutilizables
 
 Ya existían y se reutilizaron sin reconstruir:
@@ -98,9 +121,9 @@ resultado pasara).
 
 - Fase 1: 21 mutantes generados, 6 sobrevivientes a los tests viejos, 0
   sobrevivientes tras las propiedades nuevas. Mutation score final 100 % (21/21).
-- Fase 2: 99 celdas con skill + 33 de ruido medidas (11 corridas × 3 modelos),
-  2 juegos de criterios (autor + ciego) sobre las mismas respuestas. Costo
-  total: **8,14 USD de 15,50** (52 %). Archivos crudos en
+- Fase 2: 66 celdas con skill + 33 de ruido (sin skill) medidas, 2 juegos de
+  criterios (autor + ciego) sobre las mismas respuestas. Costo total: **8,14
+  USD de 15,50** (52 %). Archivos crudos en
   `hermes-skills/evals/runs/2026-11-30-uyverify-f2/` (respuestas, notas,
   costos por llamada, tablas).
 - Fase 3: `lake build` final — exit 0, 27437 jobs, 0 errores. Comparación de
@@ -108,9 +131,18 @@ resultado pasara).
 
 ## 6. Contraejemplos / defectos confirmados
 
-- Fase 1: **3 defectos reales** en `src/uydatos` (RUT/BCU/OSE), cada uno
-  confirmado de forma independiente antes de incorporarse como regresión —
-  no se reportó ningún hallazgo del fuzzer sin esa confirmación aparte.
+- Fase 1: **6 defectos confirmados** en `src/uydatos` — E1, E2, E3 (resuelto
+  3-1 por panel independiente tras una primera lectura dudosa), E5a, E5b, E6.
+  Los seis caen en **RUT y BCU**; OSE recibió propiedades y pruebas nuevas
+  pero ningún defecto confirmado. Cada uno fue confirmado de forma
+  independiente antes de incorporarse como regresión — no se reportó ningún
+  hallazgo del fuzzer sin esa confirmación aparte. **Importante: detectados y
+  protegidos con tests de regresión (`xfail(strict)`), pero el diff real
+  entre `main` y el commit `d3c6728` no toca `rut.py` ni `bcu.py` — los
+  defectos todavía NO están corregidos en el código fuente**, solo
+  documentados y cubiertos. (E4, una limitación conocida del algoritmo
+  oficial de cédula, se clasificó correctamente como EXPECTED, no como
+  defecto — no cuenta en los 6.)
 - Fase 2: ningún defecto de *producto*, pero **un hallazgo de proceso real**:
   la variante `minimalista` de `designing-mechanical-guards` perdió contenido
   original mientras su propio cuerpo afirmaba lo contrario («contiene
@@ -186,15 +218,20 @@ nueva.**
 
 ## 9. Conocimiento transferible a los repositorios existentes
 
-- **`uy-datos-abiertos`**: 3 defectos corregidos con regresión, mutation
-  score 100 % documentado, rama `exp/uydatafuzz` disponible para integrar.
+- **`uy-datos-abiertos`**: 6 defectos **detectados y cubiertos con
+  regresión** (no corregidos en el código fuente todavía — ver sección 6),
+  mutation score 100% documentado, rama `exp/uydatafuzz` disponible para
+  integrar junto con la corrección pendiente de `rut.py`/`bcu.py`.
 - **`hermes-skills`**: `unattended-run-verification` 1.4.0 y
   `answer-evals-anchored-to-source` 1.2.0 (formas FOCUS) adoptadas en el tap,
   con doble revisión independiente y recibos (`exp/uyverify-f2`, push hecho).
   `designing-mechanical-guards` NO se reduce — decisión con evidencia, no
   omisión. Lección operativa nueva en la skill `cli-agent-delegation`:
   `claude -p` niega escrituras, diffear la superficie de un escritor delegado
-  después de cada escritura.
+  después de cada escritura. **Antes de fusionar la rama `exp/uyverify-f2`:
+  `main` tiene 21 commits que esa rama no tiene, y la rama tiene 10 que
+  `main` no tiene — divergencia real, no fusionar sin revisar los cambios
+  concurrentes.**
 - **`mcp-uruguay`**: hallazgo de que el patrón "piso" (cota inferior cuando
   falta dato) ya está documentado en dos módulos (`compras_estado`,
   `rio_y_clima`) — útil si alguna vez se quiere unificar esa prosa en una
