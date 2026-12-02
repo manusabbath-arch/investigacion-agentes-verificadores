@@ -125,3 +125,41 @@ perdió todo lo que encontró la otra.
 
 110 llamadas API en 8 workers (ruta `coder`). Sin medición por llamada:
 dentro del tope de 5 USD según la tarifa de la ruta, pero no medido.
+
+## 7. Correcciones (ramas locales, sin push)
+
+Cada corrección se hizo en un worktree nuevo desde `origin/main`
+(`~/worktrees/exp05/<repo>`), con un test de regresión que falla antes del
+fix (RED observado) y la suite del repo después.
+
+| Defecto | Repo / rama | Commit | Verificación |
+|---|---|---|---|
+| work-bench: costo desconocido = 0 en el tope (`correr.py`) y en la tabla (`medir.py`) | hermes-skills `fix/exp05-workbench-costo-desconocido` | 0707c48 | 4 tests nuevos RED→GREEN; work-bench 73 passed; riesgo del guard: `medio` (sin recibo) |
+| qartod aplica salto a la lluvia | rastro-publico `fix/exp05-qartod-lluvia` | d336f5d | 1 test RED→GREEN; suite 456 passed (pre-commit del repo) |
+| arch002: fecha sin zona contra fecha con zona | cuantocuestauruguay `fix/exp05-arch002-zona-horaria` | sin commit (ver abajo) | 3 tests; backend 132 passed |
+| quiniela: multiplicador del esperado | loteria-uy `fix/exp05-quiniela-calendario` | pendiente de la suite completa | 2 tests RED→GREEN |
+| calendario: mes siguiente = +30 días | loteria-uy (misma rama) | pendiente | 1 test RED→GREEN + 1 de preservación (cambio de año) |
+
+Decisiones tomadas en las correcciones:
+
+- work-bench: ante una llamada facturada sin costo conocido, el tope **frena**
+  (fail-closed, `sin_presupuesto` con motivo) en lugar de estimar el costo.
+  Es la doctrina del repo («no se adivina el costo») y la de `ronda.py`. Se
+  puede cambiar a "estimar con el tope por corrida" si frenar la matriz por un
+  timeout resulta demasiado estricto.
+- qartod: las filas de lluvia ya marcadas `salto` en `diarios.csv` no se
+  re-marcan (`marcar()` es idempotente). El fix no reescribe datos guardados.
+- quiniela: el esperado pasa a ser `observaciones / 10` por período, la misma
+  regla que `compute_digit_frequency_period`, en vez de un multiplicador fijo.
+
+Bloqueo en cuantocuesta: el hook local `.git/hooks/pre-commit` exige que
+`.git` sea un directorio (`[ ! -d ".git" ]`), así que rechaza cualquier
+`git worktree`. El guard de la sesión prohíbe `--no-verify`, con razón. El
+cambio queda en stage en `~/worktrees/exp05/cuantocuesta`. Para commitearlo
+hay que hacer una de dos cosas: arreglar el hook (`git rev-parse --git-dir` en
+lugar de `-d .git`) o commitear desde el checkout principal, que hoy está en
+otra rama (`fix/a4-etl-api-key`).
+
+Entorno: al venv de loteria-uy le faltaban dependencias declaradas en
+`requirements.txt` (pytest, scipy, entre otras). Se instalaron con
+`uv pip install -r requirements.txt` para poder correr los tests.
