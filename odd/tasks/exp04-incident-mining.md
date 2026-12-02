@@ -11,9 +11,10 @@ Engram mirror: PENDING (engram resolves cwd=/home/mamba, not this repo).
 ## Tasks
 - T1 S1 inline: README correction 3 superseded; 3538402 verified NOT in origin/main. done
 - T2 S4 inline: PRE-REGISTRO.md + deterministic sample (pool.json, muestra.json). done
-- T3 S2-S3 delegated (mapping trigger: 30 diffs across 4 repos exceed inline budget): 4 read-only classifiers, one per repo. pending
-- T4 S2 inline: spot-check >=4 classifications, aggregate metrics, write catalog + EXP-05 seeds. pending
+- T3 S2-S3 delegated (mapping trigger: 30 diffs across 4 repos exceed inline budget): 4 read-only classifiers, one per repo. done (87 api calls, 4.5 min)
+- T4 S2 inline: spot-check >=4 classifications, aggregate metrics, write catalog + EXP-05 seeds. done (RESULTADOS.md, catalogo.json)
 
 ## Log
 - L1 (01/12/2026) user: "respecto a como avanzar estoy de acuerdo con tu enfoque y criterio, podes avanzar segun mejor recomiendes" (approved Phase 0 + EXP-04, USD 0-3, read-only on source repos).
 - L2 Firecrawl wired as Hermes web.extract_backend; abstracts of 2611.15596 and 2510.09907 confirm the reported figures.
+- L3 Results: precision 24/30, 11/24 defects in controls; spot-check 4 labels 0 discrepancies, 3 E3 re-run confirmed; editable-install trap found (PYTHONPATH=src required). Next: pre-register EXP-05 with seeds AUSENTE-COMO-OK, CONTROL-INCOMPLETO, FECHAS, PROCEDENCIA.
