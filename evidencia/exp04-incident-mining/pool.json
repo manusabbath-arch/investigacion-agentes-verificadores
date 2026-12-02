@@ -1,0 +1,956 @@
+[
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "353840280b036db8f5c863aae214c6366fbdca5f",
+  "date": "2026-12-01",
+  "subject": "fix(uydatos): corrige los 6 defectos confirmados de rut/bcu (E1,E2,E3,E5a,E5b,E6)"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "87aa625d4a7e6f371d37d027ec85f8bc2c36b253",
+  "date": "2026-11-28",
+  "subject": "fix(compras): la variable del lazo tapaba el módulo catalogo (ruff F402)"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "3a93cf3fff87a2d8bf9f801b9c0381ca446070ee",
+  "date": "2026-11-27",
+  "subject": "fix(sanciones): leer el archivo 2017-2025; RUT en notación científica como None (0.19.3, #13)"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "555fb642cfbedd2be6e0ecd38ac106a52a43f76f",
+  "date": "2026-11-27",
+  "subject": "fix(inumet): con el mismo CSV publicado dos veces, el más reciente (0.19.2)"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "790eae3b298d4133ff354eb53f783aabea931402",
+  "date": "2026-11-27",
+  "subject": "fix(red): User-Agent con la forma compatible; el Parlamento vuelve a responder (0.19.1)"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "1766ab9c79cf64ed170598e98ddaf7d908b59237",
+  "date": "2026-11-26",
+  "subject": "fix: isolate verification captures to prevent cross-source hashes"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "716d34156c5e7ee1565d85dba39bb1fdb2059377",
+  "date": "2026-11-22",
+  "subject": "fix(calidad): let sugerir_limites take a physical floor so a flow is never suggested below zero"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "789e0896e8938d44087a22426953a91336077735",
+  "date": "2026-11-22",
+  "subject": "fix(inumet): when the catalog lists a file twice, use the one it says was modified last"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "62d0a0cd92eacd54fc6c5bb0aba043c8445ca3f8",
+  "date": "2026-11-22",
+  "subject": "fix(ina): validate the requested range in Uruguay time, the same time the URL asks in"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "09531d73602a2f08e39b3ff57d7c866100b2c45a",
+  "date": "2026-11-21",
+  "subject": "fix(red): retry the publish on Windows, where two concurrent replaces collide"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "f9665d0565098d2eb3e3a072841b6d634c57016e",
+  "date": "2026-11-21",
+  "subject": "fix(red): unique partial file per download so concurrent fetches do not publish a mixed copy"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "3cd1699d4a30a8097bdcf3f4fd02af79dca26053",
+  "date": "2026-11-21",
+  "subject": "fix(package): el sdist no viaja con tests, y version 0.17.2"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "6c252e475f168c1d2e810da579d8c83f65cabb12",
+  "date": "2026-11-21",
+  "subject": "fix(release): version 0.17.1 con el arbol limpio para purgar los sdists expuestos"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "2a38d9b56b21901cf9fe8b35c9039760052297d3",
+  "date": "2026-11-17",
+  "subject": "fix(privacidad): el nombre real de una empresa sancionada en la fixture, y la guarda que mira cedulas"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "631e63d997a9a8441c46b71e54447c702e7cb1b3",
+  "date": "2026-11-17",
+  "subject": "fix(red): reintentar una lectura truncada, que no es un OSError"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "ffed302e6a2d248e72f56e65eee8d2d54711e2ac",
+  "date": "2026-11-06",
+  "subject": "fix(inumet): con dos copias del viento no se elige la más nueva, y el resumen dice hasta cuándo hay dato"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "fc5553a2e6271b5e98be09ba73ed78e7a54a6eae",
+  "date": "2026-11-06",
+  "subject": "fix(sanciones): el archivo de 2025, con el RUT destruido por una planilla"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "a0b1b6cd5dbc3ef81b69fc1b0c5ccadb79c7f981",
+  "date": "2026-10-26",
+  "subject": "fix(tests): el test del descarga calcula el hoy UY como la herramienta"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "acfb8fb4ccb6ff279cce467fd1e08038c06885e1",
+  "date": "2026-10-19",
+  "subject": "fix(revisiones): las fuentes que no se midieron no son sanas, y version 0.15.1"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "fa0d215566fa7c02494ece387dc5ecdb9ba3596b",
+  "date": "2026-10-19",
+  "subject": "fix(verificar): el informe se escribe con LF, no con el salto de la plataforma"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "9228b9e62f38f1a22e4ddbb8d370f510e616e282",
+  "date": "2026-10-19",
+  "subject": "fix(privacidad): el RUT real que se colo en un doc y en una fixture, y la guarda que lo impide"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "d5db1ba81de0a555f24b2de28a249c9c344c7018",
+  "date": "2026-10-18",
+  "subject": "fix(fuentes): la fila de sanciones, que entro a LECTORES despues del manifiesto"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "0b77939d248e60fdf370dad59149812019238804",
+  "date": "2026-10-14",
+  "subject": "fix: el test de red de INUMET afirma un piso, y el docstring de compras trae los estados medidos"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "8458d06da93de658e77567fc4c19aeb72aed132b",
+  "date": "2026-10-14",
+  "subject": "fix(ancap): la URL del CSV se pide al catalogo, no se recuerda: ANCAP republico el 12/10 y el id cambio"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "3288a671ed0443e89729996a858a9d6dc5c7c8d1",
+  "date": "2026-10-10",
+  "subject": "fix(elecciones): las mesas de observados por 0 habilitados y 0 emitidos, no por la serie"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "577a4768729407c35fe243a0bcfcdb5844f0240b",
+  "date": "2026-10-10",
+  "subject": "fix(revision): mides en python -m uydatos y un piso en el conteo de indicadores"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "65e35f9955105c2c3cc6b5a2f09faab9a379adf4",
+  "date": "2026-10-10",
+  "subject": "fix(revision): lo encontrado al revisar los commits de Hermes"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "2984a0bb8a479963dcd0c186ddb399b7d441038a",
+  "date": "2026-10-09",
+  "subject": "fix(inumet): la cadencia es por variable, y los extremos se declaran"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "db0b6c65fd54783945e7f4310f78d4c0c1651eaf",
+  "date": "2026-12-01",
+  "subject": "fix(cache): publicar el indice de localidades de OSE con os.replace explicito"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "845dc4c36b823f3c03730272f970802f247309f6",
+  "date": "2026-11-27",
+  "subject": "fix: bordes de fecha en semana y feriados (cruce de 2002 y fin del calendario)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "81958fed6f927bfc37f62ff57a363cbe4774f6e7",
+  "date": "2026-11-27",
+  "subject": "fix: definir FeriadoTyped antes de SemanaTyped (esquema de semana en Python 3.10)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "bf433b67f32a0f802f2044ddab78a85aa65af8c9",
+  "date": "2026-11-27",
+  "subject": "fix: declarar salida estructurada de los informes CARU"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "dd68185be154c1361042b9f4ec18bb517912ec01",
+  "date": "2026-11-27",
+  "subject": "fix: conservar URL de origen de copias OSE"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "346483ad7e40e91c74db3d20ed1022f94079dd46",
+  "date": "2026-11-27",
+  "subject": "fix: procedencia de copias vigentes; memos de inumet, elecciones y compras más livianos"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "3c9a38872af738bb2a88f1c2946f419d70d54ab0",
+  "date": "2026-11-27",
+  "subject": "fix: conservar la procedencia de la serie diaria de INIA"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "97b64c20dbf4822b72de939655bec1e2e00797e5",
+  "date": "2026-11-27",
+  "subject": "fix: la copia vencida conserva el aviso propio; precalentar elecciones y capas"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "cda0565a8a931cd224102afa1f2ab0764f6d5b1c",
+  "date": "2026-11-26",
+  "subject": "fix(tests): declarar UTF-8 en el hijo que prueba la CLI en Windows"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "5c7cfb16eeff23ef99b4b42a57c0c9b3441ca970",
+  "date": "2026-11-26",
+  "subject": "fix(evals): el balotaje se mide con el escrutinio definitivo, y la pregunta lo dice"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "6a373a5e34df99937e94c504fb90267474e5f6a4",
+  "date": "2026-11-26",
+  "subject": "fix(dev): preservar archivos ignorados durante el fast-forward"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "da830102e4362668cd1d3878c78e08d533cd1cba",
+  "date": "2026-11-26",
+  "subject": "fix(humo): no dar por recuperada una fuente que respondio desde la cache"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "e7157cad122ada5dec5f0be3d24179820b82a4b1",
+  "date": "2026-11-26",
+  "subject": "fix(evals): guardar el detalle con nombres de modelo que tienen dos puntos"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "eedbe4e104abd2968124d8bb73324c9714020430",
+  "date": "2026-11-26",
+  "subject": "fix(mides): retirar el rechazo al recuperar una lectura valida"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c5de3439bf09bd73cf196b4802e19a462e40e6e0",
+  "date": "2026-11-26",
+  "subject": "fix(censo): no exponer rutas locales en avisos de datos ausentes"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "f95bbf148addc21c93cd3de04a78bbce0d383fe1",
+  "date": "2026-11-26",
+  "subject": "fix(evals): el esperado de Paysandu es la cifra vigente del INE, medida hoy"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "641475544e90faa1ba21ead80f64bf9fd1367695",
+  "date": "2026-11-26",
+  "subject": "fix(ubicar_punto): llevar la cifra oficial del Censo al lado de la de la capa"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "182a1f49bdf34af1c2a5a4a89fa8e61778d0f9f9",
+  "date": "2026-11-26",
+  "subject": "Revert \"fix(evals): correct Paysandu expected to the current INE figure and mark three answers confirmed\""
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "122ed151323eb4076bcde2676a145fe1fc49fc21",
+  "date": "2026-11-26",
+  "subject": "Revert \"fix(evals): balotaje questions ask for the definitive count, with observed votes\""
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "aa2d1caa6746f879251fa00ab9bf42bd205c389f",
+  "date": "2026-11-26",
+  "subject": "fix(observatorio): usar fecha de Uruguay para caducar marcas"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "7a3f640799239dd08202e508de0fccfa1e49c9d2",
+  "date": "2026-11-26",
+  "subject": "fix(observatorio): marcas independientes con temporales unicos"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "581ea5c08facc66e503312177aebbef39a7d5440",
+  "date": "2026-11-26",
+  "subject": "fix(procedencia): registrar capas calientes y URLs del censo"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "4b8fcc895fe22c6457f49ba0bdac6e5bd4feea03",
+  "date": "2026-11-21",
+  "subject": "fix(evals): balotaje questions ask for the definitive count, with observed votes"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c42271d4ceed70f4afcf526f7c7d8f04a4696087",
+  "date": "2026-11-21",
+  "subject": "fix(evals): correct Paysandu expected to the current INE figure and mark three answers confirmed"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "1261cde3cab673b0b718591852627da422c7364f",
+  "date": "2026-11-26",
+  "subject": "fix(localidad): conservar el tabulado disponible si falla el otro"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "016c360c9343f303f3b1df1c131d23c27e67052c",
+  "date": "2026-11-21",
+  "subject": "fix(servidor): send tool descriptions without docstring indentation on Python < 3.13"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "16e71ff799bc9ed06f2ff149142751649d14e4c4",
+  "date": "2026-11-21",
+  "subject": "fix(observatorio): stop offering indicators whose page cannot be read"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "dcb0819081933afee05f7bea59ddf21fc2c1181d",
+  "date": "2026-11-21",
+  "subject": "fix(remoto): poda del limitador por IP, Host permitido y envs que fallan al arrancar"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "493ad66dda54d16f2aff6ee7547293b9a15a4e3f",
+  "date": "2026-11-21",
+  "subject": "fix(cache): cada bajada a su propia carpeta temporal, sin copias rasgadas (R1)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "371facda0204672e2b4838f66b857653c301d18a",
+  "date": "2026-11-21",
+  "subject": "fix(cache): unique temp file per download so concurrent clients cannot publish a torn copy"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "e6945e6b91b373c0907c153f0e970f7207a0957b",
+  "date": "2026-11-21",
+  "subject": "fix(evals): a usage-limit refusal did not reach the agent and does not score"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "e19553ef1bdbc3442bda889d072f1135f05e5fc9",
+  "date": "2026-11-21",
+  "subject": "fix(servidor): send tool descriptions without docstring indentation on Python < 3.13"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "9f3a8a7fd188c13ac04fd5b07dc5a28024adcd20",
+  "date": "2026-11-21",
+  "subject": "fix(evals): balotaje questions ask for the definitive count, with observed votes"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "5852df97f06991de22d4510eb8b7af8a108384fd",
+  "date": "2026-11-21",
+  "subject": "fix(evals): correct Paysandu expected to the current INE figure and mark three answers confirmed"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "f0faab8adf31e9e3755bc3000e6f362e73b31678",
+  "date": "2026-11-21",
+  "subject": "fix(observatorio): stop offering indicators whose page cannot be read"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "309bd0a04f1dab67381c58ed529884595fd82f78",
+  "date": "2026-11-21",
+  "subject": "fix(evals): token budget counts cached tokens too"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c881393af7295c6dc49621d69437cf5b44567456",
+  "date": "2026-11-21",
+  "subject": "fix(evals): count one turn per assistant message, not per stream event"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "d2d6468124635a1513b41453b40361f3c12d40d2",
+  "date": "2026-11-21",
+  "subject": "fix(evals): pass the prompt after -- so --allowedTools does not swallow it"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c8639c2544643925050070d71a562acd1e34102f",
+  "date": "2026-11-21",
+  "subject": "fix(remoto): trust X-Forwarded-For only from the local proxy"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "634d962cf9f31fe2e5b1f8cb639ce3e7666aceec",
+  "date": "2026-11-16",
+  "subject": "fix(tests): la fecha de los archivos de prueba se escribe en la hora de Uruguay, no en la de la maquina"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "26030957595302d2e50e1acfaae8adf279523caa",
+  "date": "2026-11-16",
+  "subject": "fix: la hora de Uruguay, la copia buena no se borra antes de bajar, y la copia vencida avisa (M1 a M3)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "2df0cdb0de7588a550592a6bc35d6ec7e22c57a4",
+  "date": "2026-11-16",
+  "subject": "fix: una descarga cortada (IncompleteRead) vuelve con su motivo"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "a877095922210b172617a756be55e21b085ac734",
+  "date": "2026-11-16",
+  "subject": "fix: una fuente caida lo dice en el error, y la corrida semanal abre un issue al fallar"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "a5ab8252fd8b574d3ba6a148dfcc043910d20278",
+  "date": "2026-11-16",
+  "subject": "fix(tls): el servidor valida con el almacen de certificados del sistema (truststore)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c3eead5d486b0f344cf92f3fda305536415968a8",
+  "date": "2026-11-16",
+  "subject": "fix(humo): una herramienta que el repo tiene y PyPI todavia no, no es una falla"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "e121ac6113292fdf849550a9b585cb5271c5683c",
+  "date": "2026-11-04",
+  "subject": "fix(tests): las bajadas falsas escriben bytes, como red.bajar"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "d5c50607d26606b5cf68164b40a78fae8d2e5839",
+  "date": "2026-10-19",
+  "subject": "fix(server.json): la version del registro decia 0.13.0 y el workflow exige la tres veces"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "6f07e7b09a845b91d4e8359f1358f96ab9776cdc",
+  "date": "2026-10-11",
+  "subject": "fix(docs): la media del rio es 11,38 y no 11,374: el numero era de un payload parcial, y la serie es viva"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "439406d115f7e7a0dbf28a1bd71dc3b23da07bed",
+  "date": "2026-10-11",
+  "subject": "fix(privacidad): los dos documentos nuevos traian rutas de maquina; ahora usan rutas relativas y Path.home()"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "455924d2097a618825de539a455a15e86f44b8a7",
+  "date": "2026-10-11",
+  "subject": "fix: la versión que anuncia el servidor sale del paquete, y prueba de humo desde PyPI; 0.10.1"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "3f763333936c0f8ba1bf6f99f243aa616a61455a",
+  "date": "2026-10-10",
+  "subject": "fix: esquema de salida en Python 3.10 y 3.11, y la publicación prueba en 3.10"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "48918eaa0bdff9b12d0de3cc1ea3b0d58892643c",
+  "date": "2026-12-01",
+  "subject": "fix(security): baseline de los 16 hallazgos de secret_scan en los crudos de H2"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "62bf2ed3dbd431a828b72bb16529f463251c94b9",
+  "date": "2026-12-01",
+  "subject": "fix(evals): rutas personales a marcador <usuario> en ola1-no-corrida"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "c5864d4826414d8f3910b0230cf1b2166498ea89",
+  "date": "2026-12-01",
+  "subject": "fix(hooks): bit ejecutable del pre-push — el gate se activo no-ejecutable"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "c4d185895997fc7ad12cf66ffd76691b0d32c22d",
+  "date": "2026-11-30",
+  "subject": "fix(skills): procedencia honesta de las referencias movidas (revision f1bd365): version previa citada, adaptaciones declaradas, secciones de origen de catalogos-y-listas"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "ce4f0a71074e1464136c56e26b9e39cbe2b1d535",
+  "date": "2026-11-30",
+  "subject": "fix(eval): compuerta endurecida tras revision independiente: referencias citadas locales, piso por archivo original, criticas no vacias; minimalista-d-m-g MUERTA (8/9) (UYVerify F2)"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "b46c4a5c46a333690a4ae0ba6d04eee99a9eeae0",
+  "date": "2026-11-21",
+  "subject": "fix(docs): mapa de controles contaba 27 tests de scripts y son 28 tras secret_scan"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "e9538249b3287112bb559874c4ba752ccaf8a2a8",
+  "date": "2026-11-19",
+  "subject": "fix(work-bench): un artefacto que no es utf-8 es ROJO de esa celda y no una excepcion que mata la matriz"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "72847739d6d043bf42d9aa87d8833168c61fc2ff",
+  "date": "2026-11-19",
+  "subject": "fix(work-bench): recrear una celda con archivos de solo lectura y reanudar la matriz del piloto"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "51ed93d33964d3875d8e0f0b42cdaf046cc4a2ff",
+  "date": "2026-11-19",
+  "subject": "fix(work-bench): la instruccion dice donde va la evidencia y el canario lee plugin list en utf-8; piloto de panaderia con su hallazgo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "8221717d401372bef8a056d01b503c7941e3d104",
+  "date": "2026-11-19",
+  "subject": "fix(evals): seccion 27 con los totales vigentes de la tabla (239/184) y el 46 viejo por 52"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "036841f79b1de2f57094c78731596c6152378c54",
+  "date": "2026-11-19",
+  "subject": "fix(pre-push): un tag sin contenido nuevo no frena, y el dedupe no depende del orden"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "6c66ca7378aa950c9b2334e4ac9700ca52c0f072",
+  "date": "2026-11-19",
+  "subject": "fix(pre-push): el hook mira las refs que se empujan, no solo HEAD"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "417cabd304f753ed2b54f03f3a634a8045721339",
+  "date": "2026-11-19",
+  "subject": "fix(recibo): la familia se juzga por el id completo y un merge de tres padres no se exime"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "eda396b8168e954f8ba8a4196a544c1cacf52ff7",
+  "date": "2026-11-18",
+  "subject": "fix(pre-push): el pipe tambien se traga el exit de la guarda, y dos asserts que no podian fallar"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "7df21daa6738fbf00b8c1e5f9269440f168de9b2",
+  "date": "2026-11-18",
+  "subject": "fix(riesgo): la guarda de divergencia es un trinquete propio"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "face12c7b36bd7ad56a2beefb4a0c5c0c4fad64c",
+  "date": "2026-11-18",
+  "subject": "fix(pre-push): la guarda de divergencia fija su propio camino y no muta refs"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "9e1cad2a63614a75f91beac45c939350c11c25ac",
+  "date": "2026-11-18",
+  "subject": "fix(source-freshness): NaN, rutas fuera de la carpeta, OSError y JSON anidado son ROJO; documentar el limite de familia"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "6ff824b49cd22e11809ebb49c74085282d2406bd",
+  "date": "2026-11-18",
+  "subject": "fix: hallazgos de la revision por otra familia (familia de modelo, entradas malformadas, signo, rutas del mapa)"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "4ede38553a09272a452e8465feecc46968e76888",
+  "date": "2026-11-18",
+  "subject": "fix(evals): ronda.py falla cerrado ante respuestas incompletas y black-box acota la regla de preguntas generales"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "9e5cc8b810a9e6df184a22967e54af733c41c23b",
+  "date": "2026-11-18",
+  "subject": "fix(release): traer el objeto del tag antes de verify-tag, el checkout lo reemplaza por el commit"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "3e8d298cddab6694a8c8eecc35382e560c5e49e9",
+  "date": "2026-11-17",
+  "subject": "fix(recibo): un merge es limpio solo si su arbol es el de merge-tree, no el que deja --cc"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "8914c13f0784759219f93412eb4fee40e9c06b94",
+  "date": "2026-11-17",
+  "subject": "fix(recibo): un merge con resolucion de conflicto es contenido propio y necesita recibo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "010cd35853f9e34b3c9776bd73e1d80fe14186d5",
+  "date": "2026-11-17",
+  "subject": "fix(ci): el PR no pide recibo del merge sintetico y el rango irresoluble tiene su motivo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "86c4cce84126c985fe5026015ede68eee339dc6f",
+  "date": "2026-11-17",
+  "subject": "fix(pre-push): el hook es ejecutable, corre en este clon y el test no se ciega con un comentario"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "eeb84c038bb677c3d169edf717fc2d0e8b8372bc",
+  "date": "2026-11-17",
+  "subject": "fix(riesgo): normaliza la ruta, separa registro vacio de ilegible y suma el lint de descripciones"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "a8fd607281399bb8ca28146c22d3998c38c95a96",
+  "date": "2026-11-16",
+  "subject": "fix(riesgo): las guardas registradas y los trinqueles propios son riesgo alto"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "167524e486eb91ddb97ab1800b6f9fc0af992eff",
+  "date": "2026-11-16",
+  "subject": "fix(a6): el principal no decide la validez de la firma, la clave sí"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "ea8d37c5fec81fc08524c71c20d84f78bd51c0e0",
+  "date": "2026-11-16",
+  "subject": "fix(guards): inventariar los dos scripts que quedaron fuera de guards.json"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "48eba05f4c9312e3ba1da5a0f2321679d7487012",
+  "date": "2026-11-16",
+  "subject": "fix(budgets): subir los techos agregados que v2.14.0 dejó atrás"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "b7a0f8d4dbe407b95b41e368dce03101c1e22084",
+  "date": "2026-11-16",
+  "subject": "fix(pre-push): recibo_check es advisory hasta calibrar el revisor"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "51d7d6dfea17ae561522e618398cb4fefd6889f1",
+  "date": "2026-11-16",
+  "subject": "fix(registro): subir designing-mechanical-guards y documentation-drift-audit"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "3326321ac5523e1a49f29063f3b8744a6efed5b0",
+  "date": "2026-11-16",
+  "subject": "fix(work-bench): el canario de skills se deriva del repo, no de un 26 fijo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "ab9aa32fc6efabbbd105e9fb8e30d503162b87c7",
+  "date": "2026-11-16",
+  "subject": "fix(ci): el release falla sin PRIVATE_TERMS y un test lee los workflows"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "d073ed47a087dfb8604c06da2393c2eedee7ee6c",
+  "date": "2026-11-16",
+  "subject": "fix(evals): total_cost_usd no numérico no se lee como costo 0"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "dc8a89923b53d379fcd244d0696ef994c475c2b5",
+  "date": "2026-11-16",
+  "subject": "fix(validate): el barrido de datos no revisa lo que git ignora"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "50dacbcf4cf3bf5e566d030d9e4915c5bc29818c",
+  "date": "2026-11-15",
+  "subject": "fix(tap-guard): un pipe simple no convierte -Last en -a"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "83fe24311ec9089127af3d06308ec519c91e8228",
+  "date": "2026-11-15",
+  "subject": "fix(work-bench): la forma de columns en data-1 y data-2"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "2c5faca80545087c959d2bfef76eb0fa6f0a0089",
+  "date": "2026-11-15",
+  "subject": "fix(work-bench): dos contratos que la instruccion no decia, antes de correr"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "59bdd1add21984b0ed1a165f6be998b83db05b71",
+  "date": "2026-11-15",
+  "subject": "fix(work-bench): perfil dedicado en vez de copiar credenciales, y canario de carga"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "deb1a6358ff5ea45b52cf241cc4369b60bb67a59",
+  "date": "2026-11-14",
+  "subject": "fix(work-bench): el runner resuelve claude.CMD, copia solo la auth y lee is_error"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "90f9ef27e47d0ecd4f12a029b8db1ca99df7d6a4",
+  "date": "2026-11-12",
+  "subject": "fix(evals): una llamada cortada por el tope es rojo, no una respuesta vacía"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "2844d5a3b1ef2386d89dcaef4a835142d648fb8b",
+  "date": "2026-11-11",
+  "subject": "fix(readme): el bloque verify cuenta 18 skills"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "cd22dcf01c0db43c4539d54c39805509f402b911",
+  "date": "2026-11-11",
+  "subject": "fix(validador): el error de monto preciso no repite la cifra"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "27485f88d9cf8851b2e2cda542b3fa725972767f",
+  "date": "2026-11-09",
+  "subject": "fix(validate): un término privado de solo dígitos en datos sintéticos es ruido"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "d94b285bea82512d083d61e7fb6ed101dd25636e",
+  "date": "2026-11-09",
+  "subject": "fix(v3): los exports de la suite guardan sus bytes (CRLF y cp1252 son parte de la trampa)"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "4a654a108e8a577621a52fe1834c23c68864bfff",
+  "date": "2026-11-02",
+  "subject": "fix(evals): criterios medibles en grounded-citations y documentation-drift-audit; pre-registro de la ronda E"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "d963debeb82beac9e64323ad5ce2233898a3c7ba",
+  "date": "2026-11-01",
+  "subject": "fix(validate): índice de relleno o dentro de un bloque de código = rojo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "7631143d6f5fe6025ec2e811d234193732584f77",
+  "date": "2026-11-01",
+  "subject": "fix(evals): la carpeta de trabajo no se llama con (reservado en Windows)"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "023d21bbd02ae600c5e2a5db273eab58159cfd5c",
+  "date": "2026-11-01",
+  "subject": "fix(validate): rutas personales en rojo y términos privados desde un secreto del CI"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "ba17a41674d6159a818620b81b1b9e18f3e7a3a7",
+  "date": "2026-11-01",
+  "subject": "fix(anonimizar): 3 líneas de la v1.4.0 con nombres del proyecto de origen"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "e4023ed0df871b8293f7450daf508c47d37ab488",
+  "date": "2026-10-31",
+  "subject": "fix(benchmark): el filtro de scripts separa builtins de métodos (re.compile no es compile)"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "667053d6bd427cc35dcde64f3f9847bdf3a36618",
+  "date": "2026-10-31",
+  "subject": "fix(validate): git show se decodifica en UTF-8, no con la página de códigos"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "e761cf91dfe347e8037525c84450f4bb04c1fd6b",
+  "date": "2026-10-31",
+  "subject": "fix(validate): montos de benchmarks/ son sintéticos; los términos privados se chequean igual"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "92eb31313be0a4b8567d5c2dbf8280aff72bf6e7",
+  "date": "2026-10-31",
+  "subject": "fix(benchmark): el prompt va por stdin y sin --bare"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "cdbd3546e335ba36516f3848bc6a8a3cfa21c03f",
+  "date": "2026-10-19",
+  "subject": "fix(provenance_seal): salida en UTF-8 en cualquier plataforma"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "1acb64f5adcfdece88ef9c8bc65dcf0eedaf620c",
+  "date": "2026-10-28",
+  "subject": "fix(web): publicar_sitio devuelve rutas con barra normal tambien en Windows"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "0f00bd6e9c28fe4b523d65864a78fd56c929d32f",
+  "date": "2026-10-27",
+  "subject": "fix(contratos): una observacion ilegible ya no pinta verde ni se descarta en silencio"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "953d03f65de9b8a0ee2b9d6f6852d154012c42bc",
+  "date": "2026-10-27",
+  "subject": "fix(pagina): pista del mapa se retira al final del scroll y anillo tactil invisible en los puntos"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "4ef92b7f9ddcd19e18176b3ea0a37ef392da87e9",
+  "date": "2026-10-27",
+  "subject": "fix(pagina): lineas guia y dispersion del cluster del mapa, fade de scroll en movil y ajustes de contraste (ronda 2)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "b44c96652f4a0122ad0d7ac2cb37c4edfe562b69",
+  "date": "2026-10-27",
+  "subject": "fix(pagina): la grid de playas ya no se autodescarta; mapa visible en movil y ajustes de la revision visual"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "abc3087bc76e3dcafa4c7358fdff891c28562a1f",
+  "date": "2026-10-27",
+  "subject": "fix(hidro): el encabezado del CSV es el contrato, los appenders lo cobran y diarios.csv se re-deriva de lecturas"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "96a2ae87529cd474291268d411c96b4dad8f1f0c",
+  "date": "2026-10-27",
+  "subject": "fix(pruebas): utf-8 seguro para el subprocess de crecidas (windows)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "16a7698c63384cedb9a93a327e0753c96440e86d",
+  "date": "2026-10-26",
+  "subject": "fix: saca del indice el worktree de otro agente, y lo ignora"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "ef4f8756163226f6578dfc0d624d19b1186970a3",
+  "date": "2026-10-26",
+  "subject": "fix(calibracion): el umbral se decide por lecturas satelitales distintas, no por pares"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "bf83b071debf87f81c152f92306acdbe69b2e76e",
+  "date": "2026-10-26",
+  "subject": "fix(guardas): el hook habla UTF-8 también en Windows"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "2eabb26f53776db16cf181026ba30e06dbd756ae",
+  "date": "2026-10-26",
+  "subject": "fix(pagina): una lectura sin línea de base no pinta la playa"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "a48349e6550aa56e43ad30e9f518569ce294aa03",
+  "date": "2026-10-26",
+  "subject": "fix(qartod): un día seco de lluvia (P constante en 0) es normal, no sensor clavado"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "e58414a1d2ea8f22eb5630ca27ea248a81520ece",
+  "date": "2026-10-26",
+  "subject": "fix(satelite): firmar cada lectura y fallar si alguna lectura falla"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "a73b1c89b7e5615ad1c5702e4ad55ec1f8d297d2",
+  "date": "2026-10-26",
+  "subject": "fix(estado): buscaba los respaldos al lado del script, no al lado de los datos"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "74d54d58f498486426c09a4cfa60257b1fa84c6d",
+  "date": "2026-10-26",
+  "subject": "fix(satelite): la línea de base solo usa lecturas anteriores a la fecha (regla 2)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "69ca35115b44424554ec39e0bca278238a066388",
+  "date": "2026-10-26",
+  "subject": "fix(pruebas): la prueba de instalar.sh daba verde en Windows por coincidencia"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "87f83c98d97b98ad92e45293730e1d2153611fe3",
+  "date": "2026-10-26",
+  "subject": "fix(tests): el test de instalar.sh --con-web es de Linux/WSL; en Windows se salta"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "0ec99a93b94c34b52da51d85d3f2cf0a2b34e6a6",
+  "date": "2026-10-26",
+  "subject": "fix(satelite): la línea de base solo usa lecturas anteriores a la fecha (regla 2)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "a74c5d32d69c90ca45ef2daea4820b578df0b1b8",
+  "date": "2026-10-25",
+  "subject": "fix(evaluar): el tope de la CARU limpia no se aplica a una espuma verificada posterior a la muestra"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "d4014ccd3288afb87b1c6e3f65c343c3d1dcd977",
+  "date": "2026-10-25",
+  "subject": "fix(estado): pendiente CARU de verdad — la semana cubierta por otro informe no lo es (mismo criterio del cron)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "71f25c726bd73f8da1de548f7f900e1d5b5cb167",
+  "date": "2026-10-25",
+  "subject": "fix(caru): extraer con pdftotext primero — pypdf parte las fechas y pierde la muestra de la semana (fixture real)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "0a173bbeeee9f2e82183ef58d865bfbfd8c7f6aa",
+  "date": "2026-10-25",
+  "subject": "fix(pagina): la ficha OSE muestra '5' y '<5', no '5.0' (formato %g)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "1315b0da20e883b91e7ee5feb08509b4171d24cd",
+  "date": "2026-10-25",
+  "subject": "fix(pagina): 'debil' no se leia en la cascada, y una observacion sola no es fuerte"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "b947665a2ca54732a4cc8b9d7eb67343eef401e7",
+  "date": "2026-10-25",
+  "subject": "fix(caru): la muestra arrastrada y el titulo con guiones no tiran el informe"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "a97ec3b9b5cbceb84f222292121fb373e6bde21b",
+  "date": "2026-10-25",
+  "subject": "fix(ctm,oan): rechazar en vez de arreglar en los dos parsers tolerantes"
+ }
+]
