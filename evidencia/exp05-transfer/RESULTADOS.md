@@ -137,8 +137,8 @@ fix (RED observado) y la suite del repo después.
 | work-bench: costo desconocido = 0 en el tope (`correr.py`) y en la tabla (`medir.py`) | hermes-skills `fix/exp05-workbench-costo-desconocido` | 0707c48 | 4 tests nuevos RED→GREEN; work-bench 73 passed; riesgo del guard: `medio` (sin recibo) |
 | qartod aplica salto a la lluvia | rastro-publico `fix/exp05-qartod-lluvia` | d336f5d | 1 test RED→GREEN; suite 456 passed (pre-commit del repo) |
 | arch002: fecha sin zona contra fecha con zona | cuantocuestauruguay `fix/exp05-arch002-zona-horaria` | sin commit (ver abajo) | 3 tests; backend 132 passed |
-| quiniela: multiplicador del esperado | loteria-uy `fix/exp05-quiniela-calendario` | pendiente de la suite completa | 2 tests RED→GREEN |
-| calendario: mes siguiente = +30 días | loteria-uy (misma rama) | pendiente | 1 test RED→GREEN + 1 de preservación (cambio de año) |
+| quiniela: multiplicador del esperado | loteria-uy `fix/exp05-quiniela-calendario` | dd308ae | 2 tests RED→GREEN; suite por archivo igual a origin/main salvo los tests nuevos |
+| calendario: mes siguiente = +30 días | loteria-uy (misma rama) | 0bdceca | 1 test RED→GREEN + 1 de preservación (cambio de año) |
 
 Decisiones tomadas en las correcciones:
 
@@ -163,3 +163,8 @@ otra rama (`fix/a4-etl-api-key`).
 Entorno: al venv de loteria-uy le faltaban dependencias declaradas en
 `requirements.txt` (pytest, scipy, entre otras). Se instalaron con
 `uv pip install -r requirements.txt` para poder correr los tests.
+
+Suite de loteria-uy: `pytest tests/` completo se cuelga en el segundo test tanto
+en la rama como en `origin/main` (timeout de 1500 s en ambos). Se corrió
+archivo por archivo (82, 90 s cada uno) en los dos árboles: los resultados son
+idénticos salvo los 4 tests nuevos; `tests/test_ablation.py` se cuelga en ambos.
