@@ -134,10 +134,10 @@ fix (RED observado) y la suite del repo después.
 
 | Defecto | Repo / rama | Commit | Verificación |
 |---|---|---|---|
-| work-bench: costo desconocido = 0 en el tope (`correr.py`) y en la tabla (`medir.py`) | hermes-skills `fix/exp05-workbench-costo-desconocido` | 0707c48 | 4 tests nuevos RED→GREEN; work-bench 73 passed; riesgo del guard: `medio` (sin recibo) |
-| qartod aplica salto a la lluvia | rastro-publico `fix/exp05-qartod-lluvia` | d336f5d | 1 test RED→GREEN; suite 456 passed (pre-commit del repo) |
-| arch002: fecha sin zona contra fecha con zona | cuantocuestauruguay `fix/exp05-arch002-zona-horaria` | sin commit (ver abajo) | 3 tests; backend 132 passed |
-| quiniela: multiplicador del esperado | loteria-uy `fix/exp05-quiniela-calendario` | dd308ae | 2 tests RED→GREEN; suite por archivo igual a origin/main salvo los tests nuevos |
+| work-bench: costo desconocido = 0 en el tope (`correr.py`) y en la tabla (`medir.py`) | hermes-skills `fix/exp05-workbench-costo-desconocido` ([PR #31](https://github.com/manusabbath-arch/hermes-skills/pull/31)) | 0707c48, 17452da | 4 tests nuevos RED→GREEN; work-bench 73 passed; riesgo del guard: `medio` (sin recibo) |
+| qartod aplica salto a la lluvia | rastro-publico `fix/exp05-qartod-lluvia` ([PR #47](https://github.com/manusabbath-arch/rastro-publico/pull/47)) | d336f5d | 1 test RED→GREEN; suite 456 passed (pre-commit del repo) |
+| arch002: fecha sin zona contra fecha con zona | cuantocuestauruguay `fix/exp05-arch002-zona-horaria` ([PR #13](https://github.com/manusabbath-arch/cuantocuestauruguay/pull/13)) | 588db13 | 3 tests; backend 132 passed |
+| quiniela: multiplicador del esperado | loteria-uy `fix/exp05-quiniela-calendario` ([PR #84](https://github.com/manusabbath-arch/loteria-uy/pull/84)) | dd308ae | 2 tests RED→GREEN; suite por archivo igual a origin/main salvo los tests nuevos |
 | calendario: mes siguiente = +30 días | loteria-uy (misma rama) | 0bdceca | 1 test RED→GREEN + 1 de preservación (cambio de año) |
 
 Decisiones tomadas en las correcciones:
@@ -168,3 +168,20 @@ Suite de loteria-uy: `pytest tests/` completo se cuelga en el segundo test tanto
 en la rama como en `origin/main` (timeout de 1500 s en ambos). Se corrió
 archivo por archivo (82, 90 s cada uno) en los dos árboles: los resultados son
 idénticos salvo los 4 tests nuevos; `tests/test_ablation.py` se cuelga en ambos.
+
+Actualización (02/12):
+
+- work-bench: a pedido del usuario se reemplazó el "frena ante el primer costo
+  desconocido" por un estimado conservador por llamada: `COSTO_DESCONOCIDO_USD = 1,00`
+  (máximo medido en 614 ejecuciones históricas: 0,80 USD), configurable con
+  `--costo-desconocido` (17452da). Se descartó un estimado de 10 USD por llamada:
+  con el tope de 60 de la matriz, 6 timeouts la habrían frenado, y 10 es 12× el
+  peor costo observado. Contra los jsonl históricos, el clasificador deja fuera los
+  registros que no llamaron al agente y cuenta los 2 timeouts/no-JSON del piloto.
+- cuantocuesta: se commiteó (588db13) arreglando el chequeo de raíz del hook
+  local. El primer intento mostró un segundo defecto del hook: dentro de un
+  worktree, su `git add app/` (corrido desde `backend/` cuando el `black` del PATH
+  reformatea) agregó `backend/app` como `app/` en la raíz (71 archivos). Se deshizo
+  ese commit local (nunca se empujó), se commiteó con las herramientas del venv y
+  el hook se restauró al original. Queda anotado en el PR.
+- Push y PR autorizados por el usuario: 4 PRs abiertos.
