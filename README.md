@@ -131,18 +131,21 @@ resultado pasara).
 
 ## 6. Contraejemplos / defectos confirmados
 
-- Fase 1: **6 defectos confirmados** en `src/uydatos` — E1, E2, E3 (resuelto
-  3-1 por panel independiente tras una primera lectura dudosa), E5a, E5b, E6.
-  Los seis caen en **RUT y BCU**; OSE recibió propiedades y pruebas nuevas
-  pero ningún defecto confirmado. Cada uno fue confirmado de forma
-  independiente antes de incorporarse como regresión — no se reportó ningún
-  hallazgo del fuzzer sin esa confirmación aparte. **Importante: detectados y
-  protegidos con tests de regresión (`xfail(strict)`), pero el diff real
-  entre `main` y el commit `d3c6728` no toca `rut.py` ni `bcu.py` — los
-  defectos todavía NO están corregidos en el código fuente**, solo
-  documentados y cubiertos. (E4, una limitación conocida del algoritmo
-  oficial de cédula, se clasificó correctamente como EXPECTED, no como
-  defecto — no cuenta en los 6.)
+- Fase 1: **6 defectos confirmados y CORREGIDOS** en `src/uydatos` — E1, E2,
+  E3 (resuelto 3-1 por panel independiente tras una primera lectura dudosa),
+  E5a, E5b, E6. Los seis caían en **RUT y BCU**; OSE recibió propiedades y
+  pruebas nuevas pero ningún defecto confirmado. Cada uno fue confirmado de
+  forma independiente antes de incorporarse como regresión. (E4, una
+  limitación conocida del algoritmo oficial de cédula, se clasificó
+  correctamente como EXPECTED, no como defecto — no cuenta en los 6.)
+  **Actualización (01/12, commit `3538402` en `exp/uydatafuzz`): los 6 están
+  corregidos en el código fuente, no solo detectados.** Al arreglarlos se
+  encontró un defecto secundario en los propios tests: 3 de los 6
+  `xfail(strict)` nunca habían ejecutado su caso generado por Hypothesis — un
+  `InvalidArgument` por mezclar `@example()` de un argumento con `@given()`
+  multi-parámetro quedaba enmascarado como "falla esperada" sin probar nada
+  real. Se corrigió junto con el defecto de producto. Suite completa: 620
+  passed, 3 skipped, ruff y mypy limpios.
 - Fase 2: ningún defecto de *producto*, pero **un hallazgo de proceso real**:
   la variante `minimalista` de `designing-mechanical-guards` perdió contenido
   original mientras su propio cuerpo afirmaba lo contrario («contiene
@@ -218,10 +221,9 @@ nueva.**
 
 ## 9. Conocimiento transferible a los repositorios existentes
 
-- **`uy-datos-abiertos`**: 6 defectos **detectados y cubiertos con
-  regresión** (no corregidos en el código fuente todavía — ver sección 6),
-  mutation score 100% documentado, rama `exp/uydatafuzz` disponible para
-  integrar junto con la corrección pendiente de `rut.py`/`bcu.py`.
+- **`uy-datos-abiertos`**: 6 defectos **confirmados y corregidos** en el
+  código fuente (commit `3538402`, rama `exp/uydatafuzz`), mutation score
+  100% documentado. Listo para integrar a `main`.
 - **`hermes-skills`**: `unattended-run-verification` 1.4.0 y
   `answer-evals-anchored-to-source` 1.2.0 (formas FOCUS) adoptadas en el tap,
   con doble revisión independiente y recibos (`exp/uyverify-f2`, push hecho).
