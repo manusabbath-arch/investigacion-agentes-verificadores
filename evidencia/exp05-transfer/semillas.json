@@ -1,0 +1,137 @@
+[
+ {
+  "family": "F1",
+  "repo": "uy-datos-abiertos",
+  "seed": "acfb8fb",
+  "py_files": 3,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 0,
+  "detected": false
+ },
+ {
+  "family": "F1",
+  "repo": "rastro-publico",
+  "seed": "a97ec3b",
+  "py_files": 5,
+  "fires_on_removed_lines": 1,
+  "fires_on_added_lines": 0,
+  "detected": true
+ },
+ {
+  "family": "F1",
+  "repo": "rastro-publico",
+  "seed": "2eabb26",
+  "py_files": 6,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 1,
+  "detected": false
+ },
+ {
+  "family": "F1",
+  "repo": "hermes-skills",
+  "seed": "deb1a63",
+  "py_files": 1,
+  "fires_on_removed_lines": 1,
+  "fires_on_added_lines": 0,
+  "detected": true
+ },
+ {
+  "family": "F1",
+  "repo": "hermes-skills",
+  "seed": "d073ed4",
+  "py_files": 2,
+  "fires_on_removed_lines": 3,
+  "fires_on_added_lines": 0,
+  "detected": true
+ },
+ {
+  "family": "F2",
+  "repo": "rastro-publico",
+  "seed": "d4014cc",
+  "py_files": 1,
+  "fires_on_removed_lines": 1,
+  "fires_on_added_lines": 1,
+  "detected": true
+ },
+ {
+  "family": "F2",
+  "repo": "uy-datos-abiertos",
+  "seed": "2a38d9b",
+  "py_files": 2,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 1,
+  "detected": false
+ },
+ {
+  "family": "F2",
+  "repo": "hermes-skills",
+  "seed": "6c66ca7",
+  "py_files": 2,
+  "fires_on_removed_lines": 2,
+  "fires_on_added_lines": 11,
+  "detected": true
+ },
+ {
+  "family": "F2",
+  "repo": "mcp-uruguay",
+  "seed": "309bd0a",
+  "py_files": 3,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 0,
+  "detected": false
+ },
+ {
+  "family": "F2",
+  "repo": "mcp-uruguay",
+  "seed": "c881393",
+  "py_files": 2,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 0,
+  "detected": false
+ },
+ {
+  "family": "F3",
+  "repo": "rastro-publico",
+  "seed": "74d54d5",
+  "py_files": 2,
+  "fires_on_removed_lines": 0,
+  "fires_on_added_lines": 0,
+  "detected": false
+ },
+ {
+  "family": "F3",
+  "repo": "uy-datos-abiertos",
+  "seed": "62d0a0c",
+  "py_files": 2,
+  "fires_on_removed_lines": 2,
+  "fires_on_added_lines": 0,
+  "detected": true
+ },
+ {
+  "family": "F3",
+  "repo": "mcp-uruguay",
+  "seed": "845dc4c",
+  "py_files": 2,
+  "fires_on_removed_lines": 2,
+  "fires_on_added_lines": 2,
+  "detected": true
+ },
+ {
+  "family": "F4",
+  "repo": "uy-datos-abiertos",
+  "seed": "65e35f9",
+  "py_files": 4,
+  "fires_on_removed_lines": 1,
+  "fires_on_added_lines": 0,
+  "detected": true
+ },
+ {
+  "family": "F4",
+  "repo": "mcp-uruguay",
+  "seed": "dd68185",
+  "py_files": 2,
+  "fires_on_removed_lines": 2,
+  "fires_on_added_lines": 0,
+  "detected": true
+ }
+]
