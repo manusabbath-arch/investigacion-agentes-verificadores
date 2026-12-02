@@ -76,3 +76,13 @@ produjo candidatos es OpenAI: el confirmador pasa a ser `openai/gpt-4o-mini`
 (ruta `general`). Es un modelo más débil que los productores, y eso limita la
 lectura del acuerdo: un desacuerdo puede ser un error del confirmador. Por eso
 cada desacuerdo se resuelve con evidencia ejecutable y no con un tercer juicio.
+
+## Enmienda 2 (02/12, 14:01, todavía sin veredictos del confirmador)
+
+`general` (OpenRouter) también devolvió HTTP 402 por falta de saldo. Las rutas
+`grok` (xAI) y OpenCode Console estaban sin saldo desde el 21/11. La única ruta
+con saldo que no es `deep` (C2) ni `coder` (T y C) es `fast`:
+`deepseek-v4.1-flash`, un modelo distinto pero de la MISMA familia que los
+productores de T y C. El confirmador sigue ciego al brazo, que era el sesgo
+principal a corregir. Lo que esta confirmación ya no controla es la
+independencia de familia respecto de T y C, y queda declarado como límite.
