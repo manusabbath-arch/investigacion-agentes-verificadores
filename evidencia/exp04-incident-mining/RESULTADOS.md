@@ -87,3 +87,11 @@ AUSENTE-COMO-OK, CONTROL-INCOMPLETO, FECHAS y PROCEDENCIA: las cuatro con
 ocurrencias en ≥2 repos, y con candidatos concretos en `catalogo.json`
 (`transfer_candidate`). Control negativo y presupuesto se pre-registran en
 EXP-05 antes de buscar.
+
+## Nota de proceso
+
+El clasificador de rastro-publico escribió además su salida cruda en
+`rastro-publico-result.json` (21:38), fuera de lo que se le pidió (devolver el
+JSON en la respuesta). Es inocuo y coincide con su respuesta, pero es el mismo
+tipo de desvío de superficie ya visto en la Fase 2: se versiona como dato
+crudo y se registra.
