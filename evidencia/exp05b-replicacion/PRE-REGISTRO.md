@@ -66,3 +66,13 @@ Solo lectura en los repos fuente y en el snapshot. No se corrige código en este
 experimento. Presupuesto: 92 llamadas del brazo C2 y hasta 30 del confirmador;
 tope orientativo 10 USD (ruta paga de Anthropic). Costo por llamada no medido
 por el harness; se reporta el conteo.
+
+## Enmienda (02/12, 13:58, antes de que ningún confirmador diera veredictos)
+
+Las dos rutas del confirmador fallaron sin llegar a responder:
+`opencode-coder` devolvió HTTP 400 («omen-alpha isn't included in OpenCode Go»)
+y `verifier` devolvió HTTP 402 (sin saldo). La única familia disponible que no
+produjo candidatos es OpenAI: el confirmador pasa a ser `openai/gpt-4o-mini`
+(ruta `general`). Es un modelo más débil que los productores, y eso limita la
+lectura del acuerdo: un desacuerdo puede ser un error del confirmador. Por eso
+cada desacuerdo se resuelve con evidencia ejecutable y no con un tercer juicio.
