@@ -1,0 +1,182 @@
+[
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "62d0a0cd92eacd54fc6c5bb0aba043c8445ca3f8",
+  "date": "2026-11-22",
+  "subject": "fix(ina): validate the requested range in Uruguay time, the same time the URL asks in"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "acfb8fb4ccb6ff279cce467fd1e08038c06885e1",
+  "date": "2026-10-19",
+  "subject": "fix(revisiones): las fuentes que no se midieron no son sanas, y version 0.15.1"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "0b77939d248e60fdf370dad59149812019238804",
+  "date": "2026-10-14",
+  "subject": "fix: el test de red de INUMET afirma un piso, y el docstring de compras trae los estados medidos"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "2a38d9b56b21901cf9fe8b35c9039760052297d3",
+  "date": "2026-11-17",
+  "subject": "fix(privacidad): el nombre real de una empresa sancionada en la fixture, y la guarda que mira cedulas"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "d5db1ba81de0a555f24b2de28a249c9c344c7018",
+  "date": "2026-10-18",
+  "subject": "fix(fuentes): la fila de sanciones, que entro a LECTORES despues del manifiesto"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "8458d06da93de658e77567fc4c19aeb72aed132b",
+  "date": "2026-10-14",
+  "subject": "fix(ancap): la URL del CSV se pide al catalogo, no se recuerda: ANCAP republico el 12/10 y el id cambio"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "65e35f9955105c2c3cc6b5a2f09faab9a379adf4",
+  "date": "2026-10-10",
+  "subject": "fix(revision): lo encontrado al revisar los commits de Hermes"
+ },
+ {
+  "repo": "uy-datos-abiertos",
+  "sha": "555fb642cfbedd2be6e0ecd38ac106a52a43f76f",
+  "date": "2026-11-27",
+  "subject": "fix(inumet): con el mismo CSV publicado dos veces, el más reciente (0.19.2)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "1261cde3cab673b0b718591852627da422c7364f",
+  "date": "2026-11-26",
+  "subject": "fix(localidad): conservar el tabulado disponible si falla el otro"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "e121ac6113292fdf849550a9b585cb5271c5683c",
+  "date": "2026-11-04",
+  "subject": "fix(tests): las bajadas falsas escriben bytes, como red.bajar"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "dd68185be154c1361042b9f4ec18bb517912ec01",
+  "date": "2026-11-27",
+  "subject": "fix: conservar URL de origen de copias OSE"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "309bd0a04f1dab67381c58ed529884595fd82f78",
+  "date": "2026-11-21",
+  "subject": "fix(evals): token budget counts cached tokens too"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c42271d4ceed70f4afcf526f7c7d8f04a4696087",
+  "date": "2026-11-21",
+  "subject": "fix(evals): correct Paysandu expected to the current INE figure and mark three answers confirmed"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "a5ab8252fd8b574d3ba6a148dfcc043910d20278",
+  "date": "2026-11-16",
+  "subject": "fix(tls): el servidor valida con el almacen de certificados del sistema (truststore)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "845dc4c36b823f3c03730272f970802f247309f6",
+  "date": "2026-11-27",
+  "subject": "fix: bordes de fecha en semana y feriados (cruce de 2002 y fin del calendario)"
+ },
+ {
+  "repo": "mcp-uruguay",
+  "sha": "c881393af7295c6dc49621d69437cf5b44567456",
+  "date": "2026-11-21",
+  "subject": "fix(evals): count one turn per assistant message, not per stream event"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "deb1a6358ff5ea45b52cf241cc4369b60bb67a59",
+  "date": "2026-11-14",
+  "subject": "fix(work-bench): el runner resuelve claude.CMD, copia solo la auth y lee is_error"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "48918eaa0bdff9b12d0de3cc1ea3b0d58892643c",
+  "date": "2026-12-01",
+  "subject": "fix(security): baseline de los 16 hallazgos de secret_scan en los crudos de H2"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "eda396b8168e954f8ba8a4196a544c1cacf52ff7",
+  "date": "2026-11-18",
+  "subject": "fix(pre-push): el pipe tambien se traga el exit de la guarda, y dos asserts que no podian fallar"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "d073ed47a087dfb8604c06da2393c2eedee7ee6c",
+  "date": "2026-11-16",
+  "subject": "fix(evals): total_cost_usd no numérico no se lee como costo 0"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "3326321ac5523e1a49f29063f3b8744a6efed5b0",
+  "date": "2026-11-16",
+  "subject": "fix(work-bench): el canario de skills se deriva del repo, no de un 26 fijo"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "48eba05f4c9312e3ba1da5a0f2321679d7487012",
+  "date": "2026-11-16",
+  "subject": "fix(budgets): subir los techos agregados que v2.14.0 dejó atrás"
+ },
+ {
+  "repo": "hermes-skills",
+  "sha": "6c66ca7378aa950c9b2334e4ac9700ca52c0f072",
+  "date": "2026-11-19",
+  "subject": "fix(pre-push): el hook mira las refs que se empujan, no solo HEAD"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "1acb64f5adcfdece88ef9c8bc65dcf0eedaf620c",
+  "date": "2026-10-28",
+  "subject": "fix(web): publicar_sitio devuelve rutas con barra normal tambien en Windows"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "a97ec3b9b5cbceb84f222292121fb373e6bde21b",
+  "date": "2026-10-25",
+  "subject": "fix(ctm,oan): rechazar en vez de arreglar en los dos parsers tolerantes"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "4ef92b7f9ddcd19e18176b3ea0a37ef392da87e9",
+  "date": "2026-10-27",
+  "subject": "fix(pagina): lineas guia y dispersion del cluster del mapa, fade de scroll en movil y ajustes de contraste (ronda 2)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "2eabb26f53776db16cf181026ba30e06dbd756ae",
+  "date": "2026-10-26",
+  "subject": "fix(pagina): una lectura sin línea de base no pinta la playa"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "d4014ccd3288afb87b1c6e3f65c343c3d1dcd977",
+  "date": "2026-10-25",
+  "subject": "fix(estado): pendiente CARU de verdad — la semana cubierta por otro informe no lo es (mismo criterio del cron)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "74d54d58f498486426c09a4cfa60257b1fa84c6d",
+  "date": "2026-10-26",
+  "subject": "fix(satelite): la línea de base solo usa lecturas anteriores a la fecha (regla 2)"
+ },
+ {
+  "repo": "rastro-publico",
+  "sha": "b44c96652f4a0122ad0d7ac2cb37c4edfe562b69",
+  "date": "2026-10-27",
+  "subject": "fix(pagina): la grid de playas ya no se autodescarta; mapa visible en movil y ajustes de la revision visual"
+ }
+]

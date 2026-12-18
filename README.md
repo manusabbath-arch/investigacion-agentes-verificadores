@@ -40,10 +40,12 @@ y se corrigieron aquí:
    **6** (E1, E2, E3, E5a, E5b, E6). Corregido en la sección 6.
 2. El README implicaba un defecto en OSE — los 6 confirmados caen solo en
    **RUT y BCU**; OSE recibió propiedades nuevas, no un defecto. Corregido.
-3. El README decía "corregidos" — **no están corregidos en el código
-   fuente**: el diff entre `main` y el commit `d3c6728` no toca `rut.py` ni
-   `bcu.py`. Están detectados y protegidos con regresión, nada más.
-   Corregido en las secciones 6 y 9.
+3. El README decía "corregidos" — en ese momento **no lo estaban**: el
+   diff entre `main` y el commit `d3c6728` no tocaba `rut.py` ni `bcu.py`.
+   **Superado el mismo 01/12:** el commit `3538402` (rama `exp/uydatafuzz`)
+   corrige los 6 en el código fuente (ver sección 6). Ese commit **no está
+   en `origin/main`** de `uy-datos-abiertos` (verificado con
+   `git merge-base --is-ancestor`): corregidos en la rama, no integrados.
 4. El README decía "99 celdas con skill" — `LECTURA.md` dice **66** con
    skill + 33 de ruido (99 era el total, mal etiquetado). Corregido.
 5. `hermes-skills` `main` y `exp/uyverify-f2` divergieron (21 vs 10 commits)
